@@ -680,7 +680,7 @@ main {
   flex-direction: column;
   align-items: center;
   gap: 0.9rem;
-  width: min(100% - 2rem, 900px);
+  width: min(100% - 2rem, 520px);
   margin: 0 auto 2.5rem;
   padding: 1.1rem 1rem;
   border-top: 1px solid var(--border);
@@ -1099,8 +1099,9 @@ main {
 
   .stats-bar {
     flex-direction: row;
+    justify-content: space-between;
     gap: clamp(1rem, 5vw, 3rem);
-    width: min(900px, 100% - 3rem);
+    width: min(720px, 100% - 3rem);
   }
 
   .stat-divider { width: 1px; height: 42px; }
